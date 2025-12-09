@@ -43,7 +43,7 @@ public final class ImageScreenObject: ScreenObject {
         case .bottom:
             y = abs(bounds.origin.y)
         }
-    
+
         if let cgImage = cgImage?.cropping(to: .init(origin: .init(x: x, y: y), size: intersection.size)) {
             return CIImage(cgImage: cgImage)
         } else {
